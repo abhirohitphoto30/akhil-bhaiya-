@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎂 Happy Birthday Akhil Bhaiya 🎂</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+overflow:hidden;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fad0c4,#fbc2eb);
+height:100vh;
+}
+
+.page{
+position:absolute;
+width:100%;
+height:100%;
+display:none;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+animation:fade 1s;
+}
+
+.active{
+display:flex;
+}
+
+@keyframes fade{
+from{opacity:0;transform:scale(.9);}
+to{opacity:1;transform:scale(1);}
+}
+
+h1{
+font-size:3rem;
+color:white;
+text-shadow:3px 3px 10px black;
+margin-bottom:20px;
+}
+
+h2{
+color:white;
+font-size:2rem;
+margin-bottom:20px;
+}
+
+p{
+color:white;
+font-size:1.2rem;
+max-width:900px;
+line-height:1.8;
+}
+
+button{
+padding:15px 30px;
+border:none;
+border-radius:50px;
+font-size:18px;
+cursor:pointer;
+background:white;
+color:#ff4081;
+font-weight:bold;
+margin-top:25px;
+transition:.4s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+img{
+width:320px;
+height:420px;
+object-fit:cover;
+border-radius:25px;
+border:8px solid white;
+box-shadow:0 0 30px white;
+margin-bottom:20px;
+}
+
+.balloon{
+position:absolute;
+bottom:-150px;
+font-size:40px;
+animation:float 10s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+100%{transform:translateY(-120vh);}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Floating Balloons -->
+
+<div class="balloon" style="left:5%;animation-duration:12s;">🎈</div>
+<div class="balloon" style="left:15%;animation-duration:9s;">🎉</div>
+<div class="balloon" style="left:25%;animation-duration:14s;">🎈</div>
+<div class="balloon" style="left:35%;animation-duration:10s;">🎊</div>
+<div class="balloon" style="left:45%;animation-duration:13s;">🎈</div>
+<div class="balloon" style="left:55%;animation-duration:11s;">🎉</div>
+<div class="balloon" style="left:65%;animation-duration:15s;">🎈</div>
+<div class="balloon" style="left:75%;animation-duration:12s;">🎊</div>
+<div class="balloon" style="left:85%;animation-duration:10s;">🎈</div>
+
+<!-- PAGE 1 -->
+
+<div class="page active" id="page1">
+<h1>🎁 STOP! 🎁</h1>
+<h2>Do You Want To Open A Special Surprise For Akhil Bhaiya? 😍</h2>
+<button onclick="nextPage(2)">YESSS ❤️</button>
+</div>
+
+<!-- PAGE 2 -->
+
+<div class="page" id="page2">
+<h1>🤔 First Tell Me...</h1>
+<h2>Is Today 01/06/2026 ? 🎂</h2>
+<button onclick="nextPage(3)">YES 🎉</button>
+</div>
+
+<!-- PAGE 3 -->
+
+<div class="page" id="page3">
+<h1>😎 Are You Ready?</h1>
+<h2>Because Something Amazing Is Waiting...</h2>
+<button onclick="nextPage(4)">OPEN IT 🚀</button>
+</div>
+
+<!-- PAGE 4 -->
+
+<div class="page" id="page4">
+
+<img src="akhil.jpg">
+
+<h1>🎂 HAPPY BIRTHDAY AKHIL BHAIYA 🎂</h1>
+
+<h2>🎉 Many Many Happy Returns Of The Day 🎉</h2>
+
+<button onclick="nextPage(5)">Next Surprise 🎁</button>
+
+</div>
+
+<!-- PAGE 5 -->
+
+<div class="page" id="page5">
+
+<h1>💖 Special Birthday Wish 💖</h1>
+
+<p>
+
+🌟 Dear Akhil Bhaiya 🌟
+
+On this very special day, we wish that every dream of yours turns into reality,
+every effort brings success, and every step leads you towards greater achievements.
+
+May your life always be filled with happiness 😄,
+good health ❤️,
+prosperity 💰,
+confidence 💪,
+and endless opportunities 🚀.
+
+May God bless you with wisdom 🧠,
+strength ⚔️,
+peace 🕊️,
+and success in every field of life.
+
+Keep smiling 😊,
+keep inspiring 🌟,
+and keep achieving bigger milestones every year.
+
+🎂 Happy Birthday Once Again 🎂
+
+</p>
+
+<button onclick="nextPage(6)">More Wishes ❤️</button>
+
+</div>
+
+<!-- PAGE 6 -->
+
+<div class="page" id="page6">
+
+<h1>🚀 Bright Future & Career Wishes 🚀</h1>
+
+<p>
+
+🌈 May your future shine brighter than the stars.
+
+📚 May knowledge guide your path.
+
+🏆 May success become your companion.
+
+💼 May your career reach extraordinary heights.
+
+💎 May your hard work always get rewarded.
+
+🌍 May you achieve everything you've ever dreamed of.
+
+👑 Stay blessed and keep ruling hearts.
+
+</p>
+
+<button onclick="nextPage(7)">Final Message ❤️</button>
+
+</div>
+
+<!-- PAGE 7 -->
+
+<div class="page" id="page7">
+
+<h1>💌 From Us To You 💌</h1>
+
+<p>
+
+🥳 Dear Akhil Bhaiya,
+
+Thank you for all the memories, support, guidance and positivity.
+
+Today we celebrate not just your birthday,
+but the wonderful person you are.
+
+May happiness never leave your side,
+and may every year become more beautiful than the last.
+
+🎂🎉🎊🎈❤️🌟🚀
+
+</p>
+
+<h2 style="margin-top:30px;">
+❤️ Sent With Love ❤️
+</h2>
+
+<h2>
+👑 Abhishek Prajapat
+<br><br>
+🤝 Rajveer Singh
+</h2>
+
+<button onclick="showFireworks()">🎊 Celebrate 🎊</button>
+
+</div>
+
+<script>
+
+function nextPage(page){
+document.querySelectorAll('.page').forEach(p=>{
+p.classList.remove('active');
+});
+
+document.getElementById('page'+page).classList.add('active');
+}
+
+function showFireworks(){
+
+document.body.style.background=
+"linear-gradient(135deg,#ff512f,#dd2476,#ff512f,#dd2476)";
+
+alert("🎂🎉 HAPPY BIRTHDAY AKHIL BHAIYA 🎉🎂\n\nMay all your dreams come true! ❤️");
+}
+
+</script>
+
+</body>
+</html>
